@@ -30,7 +30,7 @@ I still have many flaws, but I want to improve for both of us.
 I'm still becoming the best version of myself, and I want you to be the one who enjoys it.
 There are still many things to experience, and I want to live them with you.
 
-Happy Birthday, pure soul! 🎂✨
+Happy Birthday 🎂, Chanchal I love you💕 ✨
 
 With all my love and warmest wishes,
 Forever Yours 💕`
